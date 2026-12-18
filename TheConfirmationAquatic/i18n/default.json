@@ -1,0 +1,8 @@
+{
+  "Question_DropObject": "Drop {0} into the water?",
+
+  "Options_ConfirmationLevel": "Confirmation level",
+  "Options_None": "None",
+  "Options_Dialog": "Dialog",
+  "Options_Warning": "Warning"
+}

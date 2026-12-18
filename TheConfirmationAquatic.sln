@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33205.214
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TheConfirmationAquatic", "TheConfirmationAquatic\TheConfirmationAquatic.csproj", "{42B5C764-8310-4F6D-B011-50729D2AD11E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{42B5C764-8310-4F6D-B011-50729D2AD11E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{42B5C764-8310-4F6D-B011-50729D2AD11E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{42B5C764-8310-4F6D-B011-50729D2AD11E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{42B5C764-8310-4F6D-B011-50729D2AD11E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C5E72D32-8C24-4738-84AA-6E41E27F0AE2}
+	EndGlobalSection
+EndGlobal
